@@ -1,0 +1,16 @@
+---
+title: "How Students Adapt to Technological Change"
+category: ai-jobs-public-data
+labels: [AI and Jobs, AI and the Economy]
+image: images/student-career-expectations-ai.jpg
+thumbnail: images/thumbs/student-career-expectations-ai.jpg
+date: 2026-12
+paper: https://arxiv.org/abs/2612.29231
+venue: "arXiv"
+description: "Since 2022, teenagers' career expectations across 50+ countries have shifted away from AI-exposed fields like computer science toward healthcare, engineering, law, and skilled trades, with university applications beginning to follow."
+order: 0
+---
+
+**How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions.** Combining PISA surveys from over 50 countries (recording the occupations 15-year-olds expect to hold at age 30) with undergraduate application data from 20 countries, we show that since 2022 teenagers' career expectations have shifted away from AI-exposed occupations — dropping 6–9% per standard deviation of AI exposure, with sharp declines in Computer Science & IT and gains in engineering, law, healthcare, and skilled trades, led by higher-income students and boys. University applications lag expectations, but 2025–2026 data show students beginning to move toward less AI-exposed degrees. [Read more](https://arxiv.org/abs/2612.29231)
+
+![](/images/student-career-expectations-ai.jpg){fig-alt="Two-panel chart showing field shifts in career expectations between 2018-22 and 2022-25 alongside relative changes in the 20 most-chosen occupations coloured by AI exposure"}

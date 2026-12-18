@@ -72,8 +72,18 @@
       </div>
     </div>
     <div class="board-column">
-      <h2 class="board-column-title">Impact of AI on jobs and public data</h2>
+      <h2 class="board-column-title">Economic impact of AI</h2>
       <div class="board-cards">
+      <div class="project-card" data-labels="AI and Jobs|AI and the Economy">
+        <a class="project-card-link" href="https://arxiv.org/abs/2612.29231">
+          <h3 class="project-card-title">How Students Adapt to Technological Change</h3>
+        </a>
+        <p class="project-card-desc">Since 2022, teenagers&#x27; career expectations across 50+ countries have shifted away from AI-exposed fields like computer science toward healthcare, engineering, law, and skilled trades, with university applications beginning to follow. <a class="project-card-paper-link" href="https://arxiv.org/abs/2612.29231">Read the paper&nbsp;&rarr;</a></p>
+        
+        <a class="project-card-link" href="https://arxiv.org/abs/2612.29231">
+          <img class="project-card-thumb" src="/images/thumbs/student-career-expectations-ai.jpg" alt="How Students Adapt to Technological Change" loading="lazy">
+        </a>
+      </div>
       <div class="project-card" data-labels="AI and Jobs|AI and the Economy">
         <a class="project-card-link" href="https://arxiv.org/abs/2509.15265">
           <h3 class="project-card-title">AI and Jobs: A Review</h3>
@@ -230,6 +240,16 @@
         
         <a class="project-card-link" href="https://neurips.cc/virtual/2024/poster/97439">
           <img class="project-card-thumb" src="/images/thumbs/seshat-benchmark-results.jpg" alt="Seshat Global History Benchmark" loading="lazy">
+        </a>
+      </div>
+      <div class="project-card" data-labels="AI and Jobs|AI and the Economy">
+        <a class="project-card-link" href="https://arxiv.org/abs/2612.29231">
+          <h3 class="project-card-title">How Students Adapt to Technological Change</h3>
+        </a>
+        <p class="project-card-desc">Since 2022, teenagers&#x27; career expectations across 50+ countries have shifted away from AI-exposed fields like computer science toward healthcare, engineering, law, and skilled trades, with university applications beginning to follow. <a class="project-card-paper-link" href="https://arxiv.org/abs/2612.29231">Read the paper&nbsp;&rarr;</a></p>
+        
+        <a class="project-card-link" href="https://arxiv.org/abs/2612.29231">
+          <img class="project-card-thumb" src="/images/thumbs/student-career-expectations-ai.jpg" alt="How Students Adapt to Technological Change" loading="lazy">
         </a>
       </div>
       <div class="project-card" data-labels="AI and Jobs|AI and the Economy">

@@ -36,6 +36,7 @@ CROPS = {
     "self-building-benchmarks-occupation-performance.png": None,
     "economy-evolving-complex-system-iv-cover.png": None,
     "decision-models-turing-test-kl-divergence.png": None,
+    "student-career-expectations-ai.jpg": None,
 }
 
 
